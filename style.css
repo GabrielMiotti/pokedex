@@ -1,0 +1,87 @@
+body {
+  font-family: Verdana;
+  background-color: #c77c27;
+  text-align: center;
+}
+
+h1 {
+  color: yellow;
+  font-size: 40px
+}
+
+input {
+  padding: 5px;
+  font-size: 16px;
+}
+
+button {
+  padding: 5px 10px;
+  font-size: 16px;
+  background-color: yellow;
+  border: 2px solid black;
+  cursor: pointer;
+}
+
+#aviso {
+  color: white;
+  font-size: 18px;
+}
+
+#resultado {
+  display: flex;
+  justify-content: center;
+}
+
+.carta {
+  width: 280px;
+  background-color: white;
+  border: 4px solid black;
+  padding: 10px;
+  text-align: left;
+}
+
+.carta:hover {
+  transform: translateY(-4px);
+}
+
+.carta img {
+  width: 100%;
+  background-color: #eee;
+}
+
+.carta h2 {
+  display: inline;
+  /* margin: 0; */
+}
+
+.tipo {
+  background-color: red;
+  color: white;
+  padding: 3px 8px;
+  margin-right: 6px;
+}
+
+.numero {
+  float: right;
+}
+
+.medidas {
+  display: flex;
+  justify-content: space-around;
+  margin: 12px 0;
+}
+
+.stat {
+  margin-bottom: 6px;
+}
+
+.barra {
+  background-color: #ccc;
+  height: 10px;
+  width: 100%;
+}
+
+.preenchido {
+  background-color: green;
+  height: 8px;
+}
